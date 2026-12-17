@@ -67,15 +67,20 @@ spec:
           livenessProbe:
             tcpSocket:
               port: 8080
-            initialDelaySeconds: 60
+            initialDelaySeconds: 90
             timeoutSeconds: 5
             successThreshold: 1
             failureThreshold: 5
             periodSeconds: 20
+          startupProbe:
+            tcpSocket:
+              port: 8080
+            failureThreshold: 30
+            periodSeconds: 10
           readinessProbe:
             tcpSocket:
               port: 8080
-            initialDelaySeconds: 5
+            initialDelaySeconds: 90
             timeoutSeconds: 2
             successThreshold: 1
             failureThreshold: 10
