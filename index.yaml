@@ -23,6 +23,26 @@ entries:
     version: 1.1.24
   mlogistics-int:
   - apiVersion: v2
+    appVersion: 1.1.108
+    created: "2026-12-21T16:24:22.17217389Z"
+    description: mLogistics@K8S
+    digest: 185829928543bb29b6cd9ed947e81481c48d4a2da6cc9e109dfa9c1a657e7109
+    home: https://hub.logobject.ch/rega
+    maintainers:
+    - email: tiziano.mengotti@logobject.ch
+      name: Tiziano Mengotti
+    - email: renzo.dani@logobject.ch
+      name: Renzo Dani
+    - email: kevin.christen@grabx.ch
+      name: Kevin Christen
+    name: mlogistics-int
+    sources:
+    - https://hub.logobject.ch/rega
+    type: application
+    urls:
+    - https://github.com/grabx/helm-charts/releases/download/mlogistics-int-1.1.108/mlogistics-int-1.1.108.tgz
+    version: 1.1.108
+  - apiVersion: v2
     appVersion: 1.1.107
     created: "2026-12-01T08:27:49.4361816Z"
     description: mLogistics@K8S
@@ -1803,4 +1823,4 @@ entries:
     urls:
     - https://github.com/grabx/helm-charts/releases/download/mlogistics-prod-1.1.28/mlogistics-prod-1.1.28.tgz
     version: 1.1.28
-generated: "2026-12-17T13:49:19.259678872Z"
+generated: "2026-12-21T16:24:22.172386957Z"
